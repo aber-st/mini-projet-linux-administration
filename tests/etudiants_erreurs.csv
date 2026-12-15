@@ -1,0 +1,8 @@
+login;nom;prenom;groupe
+ab;Test;Court;gi1
+Sara01;Test;Majuscule;gi1
+ali-test;Test;Tiret;gi2
+;Test;SansLogin;gi2
+mtest;Test;SansGroupe;
+ali12345678901234567;Test;Long;gi1
+testok;Valide;Etudiant;gi4

@@ -1,0 +1,10 @@
+identifiants*.csv
+*.log
+*.tar.gz
+*.zip
+*.tmp
+*.bak
+*~
+.env
+.vscode/
+.outils/
